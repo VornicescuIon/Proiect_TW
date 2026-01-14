@@ -1,0 +1,15 @@
+# Dependențe
+node_modules/
+
+# Bază de date locală
+backend/database.sqlite
+
+# Fișiere de build/producție
+frontend/build/
+
+# Variabile de mediu/securitate
+.env
+
+# Fișiere sistem
+.DS_Store
+Thumbs.db
